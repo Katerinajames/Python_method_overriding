@@ -1,27 +1,23 @@
 
+
 class A:
- def print(self):
-	 print('Hello I am a')
-	
-	
-	
+    def introduce(self):
+        print("Hello I am a")
+
 class B(A):
-	def print(self):
-	 print('Hello I am b')
- 
- 
+    def introduce(self):
+        print("Hello I am b")
+
 print("-----------------------")
-print('Objects')
-a=A()
-a.print()
-b=B()
-b.print()
+print("Objects")
+a = A()
+a.introduce()
+b = B()
+b.introduce()
+
 print("-------------------------------")
-print('Table')
-t=[a,b]
-
+print("Table")
+t = [a, b]
 for i in t:
-	i.print()
-
-
+    i.introduce()
 
